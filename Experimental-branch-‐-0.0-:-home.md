@@ -19,5 +19,5 @@ A lot of features gets tested on the `experimental` branch, and every once in a 
 
 <p>
 <a href="https://github.com/Notokr/OneLesson/wiki"><img width="133" height="52" alt="image" src="https://github.com/user-attachments/assets/e0e6a1d4-f2bd-4014-881d-660f5984ab20" /></a>
-<a href="https://github.com/Notokr/OneLesson/wiki/Experimental-branch-%E2%80%90-getting-started"><img width="469" height="52" alt="image" src="https://github.com/user-attachments/assets/1b83fabc-1f9a-4f45-ab0e-c73e9188f5ed" /></a>
+<a href="https://github.com/Notokr/OneLesson/wiki/Experimental-branch-%E2%80%90-1.0-:-getting-started"><img width="469" height="52" alt="image" src="https://github.com/user-attachments/assets/1b83fabc-1f9a-4f45-ab0e-c73e9188f5ed" /></a>
 </p>
