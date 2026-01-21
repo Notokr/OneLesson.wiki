@@ -13,3 +13,10 @@ The app is made of three main sections:
 In yellow, there is the `toolbar`. It will be separated in multiple sections, customizable by plugins.  
 In green, there is the `sidebar`. It will display advanced options for some tools.  
 In blue, there is the `document`. It will be... like... the document... How can this be unclear?
+
+***
+
+<p>
+<a href="https://github.com/Notokr/OneLesson/wiki/Experimental-branch-%E2%80%90-0.0-:-home"><img width="371" height="52" alt="previous page" src="https://github.com/user-attachments/assets/2cba16ad-c5d9-4da6-9aed-4ae7c707c2f5" /></a>
+<a href=""><img width="285" height="52" alt="next page" src="https://github.com/user-attachments/assets/780e4251-7560-4c96-9f15-2b2f66109e26" /></a>
+</p>
