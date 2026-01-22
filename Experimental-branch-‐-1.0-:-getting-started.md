@@ -8,11 +8,44 @@ This allows for faster development when trying new features. It is not used for 
 ## Structure
 
 The app is made of three main sections:  
-<img width="480" height="270" alt="image" src="https://github.com/user-attachments/assets/293ed626-3a1e-4972-858c-688e84b77698" />
+<img width="480" height="270" alt="app partitioning" src="https://github.com/user-attachments/assets/293ed626-3a1e-4972-858c-688e84b77698" />
 
 In yellow, there is the `toolbar`. It will be separated in multiple sections, customizable by plugins.  
 In green, there is the `sidebar`. It will display advanced options for some tools.  
 In blue, there is the `document`. It will be... like... the document... How can this be unclear?
+
+## Structure of the codebase
+
+All of the usefull files are located in the `src/` folder.
+
+### Components
+
+The app is made using components. It is a pretty common pattern, except that here, they are not made using any framework like react etc...  
+Each component have a folder with its name in the `components/` folder. In those folders, there is a javascript file named `ol-{component name}.js` as well as a `style.css` file for styling.
+
+<img width="218" height="258" alt="current components folder structure" src="https://github.com/user-attachments/assets/e49eba15-d5b7-470e-ac22-6661ba11c3ad" />
+
+_current `components/` folder structure_
+
+The components are custom HTML elements. To have a more general explaination, you can check [MDN web docs](https://developer.mozilla.org/en-US/docs/Web/API/Web_components/Using_custom_elements) about custom HTML elements.
+
+Here's an example of a component:
+```js
+class OLPlaceholder extends HTMLElement {
+    constructor() {
+        super();
+    }
+}
+
+customElements.define("ol-placeholder", OLPlaceholder);
+```
+
+`ol-placeholder` is the name that will be used for the tag. For instance, to use it, you will have to add this to the main HTML page:
+```html
+<ol-placeholder></ol-placeholder>
+```
+
+To add a new component, refer to the [MDN web docs](https://developer.mozilla.org/en-US/docs/Web/API/Web_components/Using_custom_elements) for documentation.
 
 ***
 
